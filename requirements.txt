@@ -1,0 +1,21 @@
+# ─── Core Framework ───────────────────────────────────────────────────────────
+streamlit>=1.35.0
+streamlit-mic-recorder>=0.0.8        # Live mic recording in browser
+
+# ─── LLM & AI APIs ────────────────────────────────────────────────────────────
+groq>=0.9.0                          # Groq API (STT + LLM — primary backend)
+openai>=1.30.0                       # OpenAI Whisper-1 + GPT-4o-mini (fallback)
+
+# ─── Local Model Support (Optional) ───────────────────────────────────────────
+# Uncomment to enable local Whisper via HuggingFace
+# transformers>=4.40.0
+# torch>=2.1.0
+# torchaudio>=2.1.0
+
+# ─── HTTP / Utilities ─────────────────────────────────────────────────────────
+requests>=2.31.0                     # Ollama local API calls
+python-dotenv>=1.0.0                 # Load .env for API keys
+pathlib2>=2.3.7; python_version<"3.4"
+
+# ─── Audio Processing ─────────────────────────────────────────────────────────
+pydub>=0.25.1                        # Audio format normalization (optional)
