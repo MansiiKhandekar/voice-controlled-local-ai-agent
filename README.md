@@ -26,9 +26,9 @@
 
 ## 🎬 Demo
 
-**Video Demo:** [YouTube Unlisted Link — insert after recording]
+**Video Demo:** https://youtu.be/0xzyGfOA7s4
 
-**Article:** [Dev.to / Medium — insert after publishing]
+**Article:** https://medium.com/@officiallymansikhandekar/building-aria-a-voice-controlled-local-ai-agent-from-scratch-26f7c889560c
 
 ---
 
